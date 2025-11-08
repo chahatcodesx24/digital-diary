@@ -8,4 +8,23 @@ body {
 .wrapper {
     max-width: 1400px;
     margin: 0 auto;
+    width: 80%;
+}
+
+.entry-card {
+    background-color: #a34883;
+    color: #e3bcd5;
+    padding: 5px;
+    margin: 7px;
+    border: 3px solid black;
+}
+
+.diary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+.date {
+    margin-bottom: 0.5rem;
 }
